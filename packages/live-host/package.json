@@ -19,7 +19,7 @@
     "dist:mac:no-publish": "npm run build && electron-builder --config electron-builder.yml --mac --publish never && node scripts/create-release-manifest.mjs"
   },
   "dependencies": {
-    "ws": "^8.19.0"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@electron/asar": "3.4.1",
@@ -34,6 +34,6 @@
     "semver": "^7.7.2",
     "tsx": "^4.20.3",
     "typescript": "^5.0.0",
-    "vite": "^6.2.4"
+    "vite": "^6.4.5"
   }
 }
