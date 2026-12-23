@@ -35,7 +35,7 @@
     "@modelcontextprotocol/sdk": "^1.30.0",
     "@noble/hashes": "1.8.0",
     "@types/node": "^22.0.0",
-    "dompurify": "3.4.14",
+    "dompurify": "3.5.0",
     "esbuild": "^0.25.0",
     "jsdom": "^26.1.0",
     "quickjs-emscripten-core": "0.32.0",
